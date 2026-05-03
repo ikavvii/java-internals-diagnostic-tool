@@ -1,0 +1,51 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Build directories
+out/
+dist/
+build/
+target/
+bin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.launch
+
+# Native binaries (let users build for their platform)
+*.dll
+*.so
+*.dylib
+native/*.dll
+native/*.so
+native/*.dylib
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.lnk
+
+# Reports (user-generated)
+reports/
+*.dat
+*.ser
+
+# Misc
+*.log
+*.tmp
+*.swp
+*~
+.env
+
+# GitHub
+*.md~
