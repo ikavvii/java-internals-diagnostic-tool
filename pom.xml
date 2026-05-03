@@ -1,0 +1,75 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.javainternals</groupId>
+    <artifactId>diagnostic-tool</artifactId>
+    <version>1.0</version>
+    <packaging>jar</packaging>
+
+    <name>Java Internals Diagnostic Tool</name>
+    <description>A desktop GUI application for exploring JVM internals, Reflection API, and JNI</description>
+    <url>https://github.com/ikavvii/java-internals-diagnostic-tool</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <name>MCA Student</name>
+            <organization>Java Internals Project</organization>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:git://github.com/ikavvii/java-internals-diagnostic-tool.git</connection>
+        <developerConnection>scm:git:ssh://github.com:ikavvii/java-internals-diagnostic-tool.git</developerConnection>
+        <url>https://github.com/ikavvii/java-internals-diagnostic-tool/tree/main</url>
+    </scm>
+
+    <properties>
+        <maven.compiler.source>8</maven.compiler.source>
+        <maven.compiler.target>8</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <!-- No external dependencies - pure Java + Swing -->
+    </dependencies>
+
+    <build>
+        <sourceDirectory>src</sourceDirectory>
+        <outputDirectory>out</outputDirectory>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-jar-plugin</artifactId>
+                <version>3.3.0</version>
+                <configuration>
+                    <archive>
+                        <manifest>
+                            <mainClass>com.javainternals.diagnostic.DiagnosticApp</mainClass>
+                        </manifest>
+                    </archive>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.11.0</version>
+                <configuration>
+                    <source>8</source>
+                    <target>8</target>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+    <!-- For Maven Central - requires GPG signing, Javadoc, Sources -->
+    <!-- See: https://central.sonatype.org/publish/publish-maven/ -->
+</project>
