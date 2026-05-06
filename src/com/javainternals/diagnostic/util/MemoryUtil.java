@@ -18,7 +18,7 @@ public class MemoryUtil {
 
     /**
      * Ordered array of SI-style binary unit suffixes used by {@link #formatBytes(long)}.
-     * Each step represents a factor of 1 024.
+     * Each step represents a factor of 1024.
      */
     private static final String[] UNITS = {"B", "KB", "MB", "GB", "TB"};
 
@@ -33,8 +33,8 @@ public class MemoryUtil {
      * Converts a raw byte count into a human-readable string with an appropriate
      * binary unit suffix (B, KB, MB, GB, or TB), rounded to two decimal places.
      *
-     * <p>The conversion uses 1 024 as the divisor at each step (i.e. 1 KB = 1 024 B,
-     * 1 MB = 1 024 KB, etc.).
+     * <p>The conversion uses 1024 as the divisor at each step (i.e. 1 KB = 1024 B,
+     * 1 MB = 1024 KB, etc.).
      *
      * <p>Examples:
      * <ul>
